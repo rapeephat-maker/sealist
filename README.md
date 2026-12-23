@@ -53,14 +53,3 @@ lib/
     settings/   App settings
     onboarding/ Notification permission screen
 ```
-
-## Notes
-
-- Tasks and notes are stored locally on the device using SharedPreferences.
-- Reminders are scheduled locally; no push notification server is used.
-- Notification availability and behavior may vary by platform and device settings.
-- The notification preference and default reminder time are not currently persisted after the app is closed.
-
-## Design
-
-SeaList's visual style is based on the original HTML/CSS prototype, with an ocean-inspired palette, soft rounded cards, layered wave elements, and **Sea**, the seal mascot.
